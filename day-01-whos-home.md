@@ -2,7 +2,7 @@
 
 **Cybersecurity concepts learned:** User accounts, Privilege, Windows security logs, Persistence, Containment
 
-> **Sources:** *Room content* comes from a public walkthrough. *Extra context* is added study material. *My practice* is left for you.
+> **Sources:** *Room content* comes from a public walkthrough. *Extra context* is added study material. 
 
 ## 1. Lab Overview
 **Room content.** The room is a Windows desktop on which one account should not exist. Emails, a notice board, account tools and the Security log provide the evidence. The context is incident response: after a phishing lure, defenders check whether someone has gained a foothold by creating or using an account.
